@@ -66,3 +66,4 @@ The preamp stage drives into saturation; lower the output trim knob to keep the 
 Vpre 73 is a product of Fuse Audio Labs. All trademarks and brand names belong to their respective owners. This page is an unofficial quick-start reference and is not affiliated with Fuse Audio Labs.
 
 <!-- m:9dea385f54 -->
+
